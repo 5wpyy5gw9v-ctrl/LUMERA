@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Connexion administrateur — LUMERA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/admin.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="login">
+  <main class="login">
+    <form id="login-form" class="panel" novalidate>
+      <h1>Espace administrateur</h1>
+      <label>Identifiant<input name="user" type="text" autocomplete="username"><span class="error" data-for="user"></span></label>
+      <label>Mot de passe<input name="password" type="password" autocomplete="current-password"><span class="error" data-for="password"></span></label>
+      <button class="btn block" type="submit">Se connecter</button>
+      <p class="muted">Avec Firebase : utilisez votre e-mail. Sinon, connexion de démonstration non sécurisée.</p>
+      <a class="link" href="index.html">← Retour à la boutique</a>
+    </form>
+  </main>
+  <noscript><p class="empty">Ce site nécessite JavaScript.</p></noscript>
+  <script src="js/storage.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+  <script src="js/firebase-config.js"></script>
+  <script src="js/storage-firebase.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/orders.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

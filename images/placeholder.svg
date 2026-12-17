@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
+  <rect width="400" height="500" fill="#f3e3df"/>
+  <path d="M90 390V220a110 110 0 0 1 220 0v170Z" fill="#fbf7f2" stroke="#b8955a" stroke-width="2"/>
+  <path d="M200 205l9 31 31 9-31 9-9 31-9-31-31-9 31-9Z" fill="#b8955a"/>
+  <text x="200" y="345" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#7c6258">Photo à ajouter</text>
+</svg>

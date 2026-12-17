@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ma commande — LUMERA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="checkout">
+  <header id="header" class="header"></header>
+  <main>
+    <section class="container"><h1 class="page-title">Finaliser ma commande</h1>
+      <div id="checkout"><div class="checkout">
+        <form id="order-form" class="panel" novalidate>
+          <label>Nom et prénom<input name="name" type="text" autocomplete="name"><span class="error" data-for="name"></span></label>
+          <label>Numéro de téléphone<input name="phone" type="tel" autocomplete="tel"><span class="error" data-for="phone"></span></label>
+          <label>Adresse<input name="address" type="text" autocomplete="street-address"><span class="error" data-for="address"></span></label>
+          <label>Ville<input name="city" type="text" autocomplete="address-level2"><span class="error" data-for="city"></span></label>
+          <label>Remarque (facultative)<textarea name="note" rows="3"></textarea><span class="error" data-for="note"></span></label>
+          <button class="btn block" type="submit">Confirmer la commande</button>
+        </form>
+        <aside class="summary" id="recap"></aside>
+      </div></div>
+    </section>
+  </main>
+  <footer id="footer" class="footer"></footer>
+  <noscript><p class="empty">Ce site nécessite JavaScript.</p></noscript>
+  <script src="js/storage.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+  <script src="js/firebase-config.js"></script>
+  <script src="js/storage-firebase.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/orders.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
